@@ -5,6 +5,7 @@ import io.quarkus.test.junit.QuarkusTest
 import io.restassured.RestAssured.given
 import org.hamcrest.CoreMatchers.`is`
 import org.junit.jupiter.api.Test
+import org.junit.jupiter.api.fail
 
 @QuarkusTest
 @QuarkusTestResource(PostgresResource::class)
@@ -19,4 +20,8 @@ class GreetingResourceTest {
              .body(`is`("Hello from Quarkus REST"))
     }
 
+    @Test
+    fun failing() {
+        fail("to test surefire-action")
+    }
 }
