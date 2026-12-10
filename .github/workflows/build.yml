@@ -34,3 +34,9 @@ jobs:
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
           fail_if_no_tests: false
+          check_name: build_test_report
+
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "to test action-surefire-report check run creation"
